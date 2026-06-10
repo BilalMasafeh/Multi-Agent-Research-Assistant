@@ -1,0 +1,26 @@
+streamlit==1.58.0
+langchain==1.3.4
+langchain-core==1.4.1
+langchain-community==0.4.2
+langchain-ollama==1.1.0
+langgraph==1.2.4
+langchain-groq==1.1.2
+groq # version unknown
+chromadb==1.5.9
+ddgs # version unknown
+trafilatura==2.1.0
+beautifulsoup4 # version unknown
+requests # version unknown
+python-dotenv # version unknown
+pydantic==2.13.4
+spacy==3.8.14
+pandas # version unknown
+numpy # version unknown
+playwright==1.60.0
+markdown # version unknown
+weasyprint==69.0
+reportlab==4.5.1
+graphviz # version unknown
+rich # version unknown
+pytest==9.0.3
+mcp>=1.0.0

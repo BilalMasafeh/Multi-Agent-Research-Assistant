@@ -1,0 +1,36 @@
+# Environment files
+.env
+.env.demo
+.env.full
+
+# Logs
+logs/
+*.log
+
+# Reports and outputs
+reports/
+generated_images/
+
+# ChromaDB data
+data/chroma/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Playwright
+.playwright/
+
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+*.bak
+*.save
+
+.DS_Store
