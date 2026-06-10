@@ -1,0 +1,72 @@
+[
+  {
+    "title": "SEP-28k Stuttering Event Dataset",
+    "url": "https://github.com/apple/ml-stuttering-events-dataset",
+    "source_type_hint": "dataset",
+    "credibility_note": "Official Apple machine learning repository for the SEP-28k stuttering event dataset.",
+    "content": "SEP-28k is a public stuttering event dataset introduced for stuttering event detection from podcast speech by people who stutter. It is used for detecting repetitions, prolongations, blocks, interjections and other disfluency labels. The dataset is relevant for supervised machine learning and benchmarking of stuttering event detection systems. Evaluation commonly reports accuracy, precision, recall and F1-score."
+  },
+  {
+    "title": "FluencyBank at TalkBank",
+    "url": "https://fluency.talkbank.org/",
+    "source_type_hint": "dataset",
+    "credibility_note": "Official FluencyBank/TalkBank resource for fluency and stuttering-related speech data.",
+    "content": "FluencyBank is a TalkBank resource for fluency-related speech and language data. It is relevant to stuttering research, clinical speech-language analysis, disfluency annotation, transcripts and speech samples. FluencyBank and TalkBank provide institutional context for datasets used in speech disorder research."
+  },
+  {
+    "title": "UCLASS Stuttering Corpus",
+    "url": "https://www.uclass.psychol.ucl.ac.uk/",
+    "source_type_hint": "dataset",
+    "credibility_note": "Seed reference to the University College London archive for stuttering speech data; verify availability during full live runs.",
+    "content": "UCLASS is a commonly cited stuttering speech corpus associated with University College London. It is relevant for stuttering and disfluency research and may support analysis of speech samples, repetitions, prolongations and blocks. This seed reference should be verified against collected live sources when internet search is enabled."
+  },
+  {
+    "title": "ASHA Stuttering Clinical Resource",
+    "url": "https://www.asha.org/public/speech/disorders/stuttering/",
+    "source_type_hint": "clinical_resource",
+    "credibility_note": "American Speech-Language-Hearing Association clinical resource.",
+    "content": "ASHA describes stuttering as a speech fluency disorder involving disruptions in speech flow. Relevant clinical event types include repetitions, prolongations and blocks. Clinical context is important for interpreting automated stuttering detection systems and their use in assessment or therapy support."
+  },
+  {
+    "title": "wav2vec 2.0 Self-Supervised Speech Representations",
+    "url": "https://arxiv.org/abs/2006.11477",
+    "source_type_hint": "academic_paper",
+    "credibility_note": "Widely used self-supervised speech representation paper.",
+    "content": "wav2vec 2.0 is a self-supervised speech representation model for learning from raw audio. For stuttering event detection, wav2vec-style embeddings can provide audio representations for classifiers that detect repetitions, prolongations, blocks and interjections. It is a model family relevant to modern speech processing."
+  },
+  {
+    "title": "Whisper Robust Speech Recognition",
+    "url": "https://arxiv.org/abs/2212.04356",
+    "source_type_hint": "academic_paper",
+    "credibility_note": "OpenAI Whisper paper on robust speech recognition.",
+    "content": "Whisper is a robust speech recognition model trained on large-scale weak supervision. It can support ASR-based stuttering analysis pipelines, although transcript-only pipelines may miss acoustic cues such as prolongations and blocks. Whisper is relevant as a tool or model for speech preprocessing and transcription."
+  },
+  {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers",
+    "url": "https://arxiv.org/abs/1810.04805",
+    "source_type_hint": "academic_paper",
+    "credibility_note": "Foundational transformer/NLP model paper.",
+    "content": "BERT is a transformer-based language representation model. In stuttering event detection research, BERT or transformer-based classifiers may be used for transcript-level or text-derived features, but claims about performance must be grounded in collected sources."
+  },
+  {
+    "title": "Automatic Speech and Audio Classification Methods for Stuttering Detection",
+    "url": "seed://speech-models-stuttering-methods",
+    "source_type_hint": "seed_reference",
+    "credibility_note": "Curated seed summary; verify exact papers in live mode.",
+    "content": "Stuttering event detection research may use acoustic features, MFCCs, spectrograms, CNN, RNN, LSTM, HMM, SVM and transformer-based classifiers. Evaluation should include accuracy, precision, recall, F1-score and sometimes AUC. This seed summarizes method categories and must not be treated as a publication."
+  },
+  {
+    "title": "Stuttering Event Types for Detection Systems",
+    "url": "seed://stuttering-event-types",
+    "source_type_hint": "seed_reference",
+    "credibility_note": "Curated domain seed for event taxonomy; verify with clinical and dataset sources in live mode.",
+    "content": "The main event categories for stuttering event detection include repetitions, prolongations, blocks and interjections. Some datasets also include no-disfluency or other-disfluency labels. Automated systems should report event-level evidence and avoid overclaiming unsupported performance."
+  },
+  {
+    "title": "Evaluation Metrics for Stuttering Event Detection",
+    "url": "seed://evaluation-metrics",
+    "source_type_hint": "seed_reference",
+    "credibility_note": "Curated metrics seed; exact benchmark numbers must come from collected papers.",
+    "content": "Evaluation for stuttering event detection should report accuracy, precision, recall, F1-score and AUC where available. F1-score is important for imbalanced event classes. Precision and recall are needed to understand false positives and false negatives for clinically meaningful event detection."
+  }
+]
